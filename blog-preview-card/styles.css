@@ -1,0 +1,70 @@
+body {
+  background: hsl(47, 88%, 63%);
+  display: flex;
+  align-items: center;
+  margin: 0;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Figtree", sans-serif;
+  flex-direction: column;
+}
+
+.container {
+  border: 1px solid hsl(0, 0%, 7%);
+  background: hsl(0, 0%, 100%); 
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px hsl(0, 0%, 7%);
+}
+
+img {
+  border-radius: 15px;
+}
+
+button {
+  display: flex;
+  margin-top: 30px;
+  background: hsl(47, 88%, 63%);
+  
+  font-weight: 800 ;
+   align-items: flex-start;
+   padding: 12px;
+   border-radius: 13px;
+}
+
+h1 {
+  margin-top:0;
+  font-weight: 800;
+}
+
+p{
+  display: flex;
+  align-items: flex-start;
+}
+
+.profile {
+  display: flex;
+  align-items: flex-start;
+}
+
+.footer {
+  display: flex;
+}
+
+.name { 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 20px;
+  font-weight: 500
+}
+
+
+  .attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+    margin-top: 50px;
+  }
+    .attribution a { 
+      color: hsl(228, 45%, 44%); 
+    }
